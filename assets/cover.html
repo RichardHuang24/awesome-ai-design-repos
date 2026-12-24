@@ -1,0 +1,78 @@
+<!doctype html>
+<!-- Source for assets/cover.png (1280x640). Render with a headless browser at that window size. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body {
+    background: #111110;
+    color: #F3F1EA;
+    font-family: "Segoe UI Variable Display", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    padding: 56px 64px;
+    display: grid;
+    grid-template-columns: 1fr 372px;
+    grid-template-rows: auto 1fr auto;
+    column-gap: 64px;
+  }
+  .mono { font-family: "Cascadia Mono", "Cascadia Code", Consolas, monospace; }
+  .label {
+    font-size: 15px; letter-spacing: 0.14em; text-transform: uppercase; color: #9B978B;
+    display: flex; align-items: center; gap: 12px;
+  }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: #FF5A1F; }
+  .label.right { justify-content: flex-end; }
+
+  .hero { align-self: center; }
+  .count {
+    font-size: 232px; line-height: 0.82; font-weight: 700; letter-spacing: -0.055em;
+    color: #FF5A1F; margin-left: -10px;
+  }
+  .title {
+    margin-top: 26px; font-size: 50px; line-height: 1.08; font-weight: 600; letter-spacing: -0.025em;
+    max-width: 700px;
+  }
+  .title em { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; letter-spacing: -0.01em; color: #FF5A1F; }
+
+  .cats { align-self: center; list-style: none; }
+  .cats li {
+    display: flex; align-items: baseline; gap: 18px;
+    padding: 8px 0; border-top: 1px solid #2B2A27;
+    font-size: 18px; color: #D9D6CC;
+  }
+  .cats li:last-child { border-bottom: 1px solid #2B2A27; }
+  .cats .n { font-size: 15px; color: #FF5A1F; width: 24px; }
+
+  .foot { font-size: 16px; color: #9B978B; align-self: end; }
+  .foot.right { text-align: right; }
+  .foot b { color: #F3F1EA; font-weight: 400; }
+</style>
+</head>
+<body>
+  <div class="label mono"><span class="dot"></span>Awesome AI Design Repos</div>
+  <div class="label right mono">Updated weekly</div>
+
+  <div class="hero">
+    <div class="count">71</div>
+    <div class="title">open-source repos that give AI coding agents <em>taste</em></div>
+  </div>
+
+  <ul class="cats">
+    <li><span class="n mono">08</span>Taste &amp; design-system skills</li>
+    <li><span class="n mono">05</span>Single-purpose skills</li>
+    <li><span class="n mono">03</span>Architecture &amp; diagrams</li>
+    <li><span class="n mono">04</span>Design tools</li>
+    <li><span class="n mono">08</span>Base components</li>
+    <li><span class="n mono">08</span>Animated components</li>
+    <li><span class="n mono">07</span>Micro-interactions</li>
+    <li><span class="n mono">08</span>Loaders</li>
+    <li><span class="n mono">14</span>Animation engines</li>
+    <li><span class="n mono">04</span>Visual assets</li>
+    <li><span class="n mono">02</span>UI testing</li>
+  </ul>
+
+  <div class="foot mono">github.com/<b>RichardHuang24/awesome-ai-design-repos</b></div>
+  <div class="foot right mono">A prompt for every category</div>
+</body>
+</html>
