@@ -9,7 +9,7 @@
 > A curated list of 71 open-source repos that help AI coding agents (Claude Code, Codex, Cursor and others) build well-designed interfaces.
 > 让 AI 编程 Agent 做出好看界面的 71 个开源仓库。
 
-**Updated weekly.** Star counts refresh automatically every Monday, and new finds are added by hand. Star or watch the repo to follow along. Star counts last refreshed: 2026-12-23.
+**Updated weekly.** Star counts refresh automatically every Monday, and new finds are added by hand. Star or watch the repo to follow along. Star counts last refreshed: 2026-12-24.
 
 Models already write page code fast enough. What separates one result from another is taste and motion. This list sorts the relevant open-source repos into 11 categories by what they are for: design skills you install into an agent, component libraries, motion libraries, loaders and visual assets.
 
